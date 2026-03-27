@@ -4,10 +4,10 @@
   "description": "eBay Marketplace Account Deletion Notification Endpoint",
   "type": "module",
   "engines": {
-    "node": "18.x"
+    "node": "24.x"
   },
   "keywords": ["ebay", "marketplace", "account-deletion", "webhook", "serverless"],
-  "author": "Your Name",
+  "author": "Alissa Petty",
   "license": "MIT"
 }
 
